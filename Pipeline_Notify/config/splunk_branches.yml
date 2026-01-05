@@ -1,0 +1,23 @@
+branches:
+  - name: fxos_19
+    project: boreas
+    splunk_filter: 'branch="uxbridge/FXOS_2_19_MAIN"'
+    enabled: true
+    
+  - name: fxos_18
+    project: boreas
+    splunk_filter: 'branch="temple/FXOS_2_18_MAIN"'
+    enabled: true
+    
+  - name: lina
+    project: lina
+    splunk_filter: 'branch="cairo"'
+    enabled: true
+    note: "Should be scalable to further branches"
+
+# To add more branches:
+# - Copy a branch block above
+# - Update name, project, splunk_filter
+# - Set enabled: true
+# - Save and re-run the script
+# Note: Build URLs and Review URLs are extracted directly from Splunk

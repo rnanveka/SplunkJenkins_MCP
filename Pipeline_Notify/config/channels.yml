@@ -1,0 +1,35 @@
+webex:
+  rooms:
+    - name: 
+      roomId: 
+      enabled: false
+    - name: PLACEHOLDER_ROOM
+      roomId: REPLACE_WITH_ACTUAL_ROOM_ID
+      enabled: false
+
+  people:
+    - name: Revanth
+      email: rnanveka@cisco.com
+      enabled: true
+    - name: Anish
+      email: andhondi@cisco.com
+      enabled: false
+    - name: Manasa
+      email: mboitei@cisco.com
+      enabled: true
+    - name: Chitransh
+      email: cmakode@cisco.com
+      enabled: false
+    - name: gnanasekar
+      email: gloganat@cisco.com
+      enabled: false
+    - name: lasya kuna
+      email: lkuna@cisco.com
+      enabled: false
+    
+
+# To add/remove:
+# - Duplicate a block, set enabled true/false.
+# - For removal, delete the block or set enabled false.
+# - Dispatcher will skip entries with enabled false or missing IDs/emails.
+

@@ -1,0 +1,56 @@
+collectors:
+  - name: jenkins_builds
+    enabled: true
+    timeout_ms: 15000
+    # FXOS Precommit Bazel platforms
+    platforms_fxos_pb:
+      - id: arm
+        dir: ARMsa/image
+        outfile: ARM-OutFile.txt
+        cache: bazel_cache.txt
+      - id: armv
+        dir: ARMVsa/image
+        outfile: ARMV-OutFile.txt
+        cache: bazel_cache.txt
+      - id: ssp
+        dir: sspsa/image
+        outfile: ssp-OutFile.txt
+        cache: bazel_cache.txt
+      - id: smp
+        dir: smpsa/image
+        outfile: smp-OutFile.txt
+        cache: bazel_cache.txt
+      - id: arsenal
+        dir: ARSENALsa/image
+        outfile: ARSENAL-OutFile.txt
+        cache: bazel_cache.txt
+      - id: wpk
+        dir: WPKsa/image
+        outfile: WPK-OutFile.txt
+        cache: bazel_cache.txt
+      - id: fp1k
+        dir: FP1Ksa/image
+        outfile: FP1K-OutFile.txt
+        cache: bazel_cache.txt
+      - id: fp3k
+        dir: FP3Ksa/image
+        outfile: FP3K-OutFile.txt
+        cache: bazel_cache.txt
+      - id: fp4k
+        dir: FP4Ksa/image
+        outfile: FP4K-OutFile.txt
+        cache: bazel_cache.txt
+    # ASA Precommit Bazel platforms (no bazel_cache.txt, parse elapsed time from outfile)
+    platforms_asa:
+      - id: arm
+        dir: ARMsa/Xpix
+        outfile: armOut.txt
+      - id: arm8
+        dir: ARMv8sa/Xpix
+        outfile: armv8Out.txt
+      - id: smp
+        dir: SMPsa/Xpix
+        outfile: smpOut.txt
+      - id: ssp
+        dir: SSPsa/Xpix
+        outfile: sspOut.txt
